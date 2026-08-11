@@ -1,1 +1,311 @@
-<!doctype html><html lang="uz"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Shaxsiy sayt</title><style>*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif;scroll-behavior:smooth}body{background:#f6f7fb;color:#222}header{position:sticky;top:0;z-index:10;background:#fff;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 12px #00000014}.logo{color:#6c5ce7;font-size:24px;font-weight:bold}nav a{color:#333;text-decoration:none;margin-left:22px;font-weight:bold}nav a:hover{color:#6c5ce7}.hero{min-height:88vh;display:flex;justify-content:center;align-items:center;text-align:center;padding:40px 20px;background:linear-gradient(135deg,#f7f5ff,#fff)}.hero-content{max-width:750px}.hero h1{font-size:52px;margin-bottom:18px}.hero h1 span{color:#6c5ce7}.hero p{color:#666;font-size:19px;line-height:1.7;margin-bottom:30px}.button{display:inline-block;background:#6c5ce7;color:#fff;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:bold}.button:hover{background:#5848c2}section{padding:80px 7%}h2{text-align:center;font-size:34px;margin-bottom:35px}.about,.contact{background:#fff;text-align:center}.about p{max-width:760px;margin:auto;color:#555;font-size:18px;line-height:1.8}.cards{display:flex;justify-content:center;gap:25px;flex-wrap:wrap}.card{width:280px;background:#fff;padding:30px;border-radius:18px;text-align:center;box-shadow:0 6px 22px #00000014}.card h3{color:#6c5ce7;margin-bottom:14px}.card p{color:#666;line-height:1.6}.contact p{margin:14px;font-size:18px}.contact a{color:#6c5ce7;text-decoration:none;font-weight:bold}footer{background:#222;color:#fff;text-align:center;padding:25px}@media(max-width:700px){header{flex-direction:column;gap:14px}nav a{margin:0 6px;font-size:13px}.hero h1{font-size:38px}.hero p{font-size:17px}}</style></head><body><header><div class="logo">Mening saytim</div><nav><a href="#home">Bosh sahifa</a><a href="#about">Men haqimda</a><a href="#activity">Faoliyatim</a><a href="#contact">Aloqa</a></nav></header><section class="hero" id="home"><div class="hero-content"><h1>Salom, men <span>Shahnoza</span></h1><p>Shaxsiy saytimga xush kelibsiz! Bu yerda men haqimda ma'lumotlar, faoliyatim va men bilan bog'lanish ma'lumotlarini topishingiz mumkin.</p><a class="button" href="#about">Men haqimda</a></div></section><section class="about" id="about"><h2>Men haqimda</h2><p>Bu joyga o'zingiz haqingizdagi ma'lumotlarni yozishingiz mumkin. Masalan, ta'limingiz, ish faoliyatingiz, qiziqishlaringiz va kelajakdagi maqsadlaringiz.</p></section><section id="activity"><h2>Faoliyatim</h2><div class="cards"><div class="card"><h3>Ta'lim</h3><p>Bu yerga ta'limingiz haqida ma'lumot yozing.</p></div><div class="card"><h3>Ishim</h3><p>Bu yerga ish faoliyatingiz haqida ma'lumot yozing.</p></div><div class="card"><h3>Qiziqishlarim</h3><p>Bu yerga hobbilaringiz va qiziqishlaringizni yozing.</p></div></div></section><section class="contact" id="contact"><h2>Men bilan bog'laning</h2><p>Telegram: <a href="https://t.me/username">@username</a></p><p>Instagram: <a href="https://instagram.com/username">@username</a></p><p>Telefon: <a href="tel:+998901234567">+998 90 123 45 67</a></p></section><footer>© 2026 Mening shaxsiy saytim</footer></body></html>
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Avtomobillarga oid blok</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f7fb;
+            color: #222;
+        }
+
+        /* Yuqori menyu */
+        header {
+            background: #ffffff;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #6c5ce7;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #6c5ce7;
+        }
+
+        /* Bosh sahifa */
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .hero-content {
+            max-width: 1400px;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span {
+            color: #6c5ce7;
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #6c5ce7;
+            color: white;
+            padding: 14px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background: #5848c2;
+        }
+
+        /* Bo'limlar */
+        section {
+            padding: 80px 38%;
+        }
+
+        section h2 {
+            text-align: center;
+            font-size: 35px;
+            margin-bottom: 40px;
+        }
+
+        .about {
+            background: white;
+            text-align: center;
+        }
+
+        .about p {
+            max-width: 750px;
+            margin: auto;
+            font-size: 18px;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        /* Xizmatlar */
+        .services {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            width: 280px;
+            padding: 30px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: #6c5ce7;
+        }
+
+        .card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /*Avtomobillarga texnik hizmat ko'rsatish mavjud emas. */
+        .contact {
+            background: #ffffff;
+            text-align: center;
+        }
+
+        .contact p {
+            margin: 12px;
+            font-size: 18px;
+        }
+
+        .contact a {
+            color: #6c5ce7;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Pastki qism */
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* Telefon uchun */
+        @media (max-width: 700px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 14px;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            .hero p {
+                font-size: 17px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- MENYU -->
+    <header>
+        <div class="logo">Zamonaviy avtomobillarni ixtiro qilish</div>
+
+        <nav>
+            <a href="#home">Bosh sahifa</a>
+            <a href="#about">Maqsad</a>
+            <a href="#services">   </a>
+            <a href="#contact">Aloqa</a>
+        </nav>
+    </header>
+
+
+    <!-- BOSH SAHIFA -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Avtomobillar bo'yicha muhandis (injener) va dizayner <span>Qodir</span></h1>
+
+            <p>
+                Agar siz ham avtomobillarga qiziqsangiz va ularni yanada rivojlantirib, yangi turdagi avtomobillar va dronlar yaratish istagingiz bo'lsa siz adashmadingiz. Bizning jamoaga qo'shiling va O'zbekiston uchun yangi avtomobil brendini ixtiro qiling
+            </p>
+
+            <a href="#about" class="button">
+                Bizning loyihamizga bilimli va tajribali muhandislarni hamkorlikka chorlaymiz
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Loyihalar -->
+    <section class="about" id="about">
+
+        <h2>Loyihalar</h2>
+
+        <p>
+           O'zbekiston Respublikasi hududida yangi avtomobil zavodlari va yig'uv zonalari tobora ko'payib bormoqda. Natijada bu hududda avtomobilning zamonaviy ko'rinishi va sifati shakllanmoqda
+        </p>
+
+    </section>
+
+
+    <!-- Avtomobil turlari -->
+    <section id="services">
+
+        <h2>Sizning loyihangiz biz uchun muhim</h2>
+
+        <div class="services">
+
+            <div class="card">
+                <h3>Ta'lim</h3>
+                <p>
+                    Tejakor sedan,mini va yo'l tanlamaslarga hozirgi kunda talab ortib bormoqda. Sendan avtomobillarini yaratishda bir qancha qulayliklar mavjud bo'lsada, mini va yo'ltanlamaslar (ofroad) mashinalar hamon yurtimizda to'liq ishlab chiqarishga qo'yilmagan.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Biz sifat va kelajakni o'z g'oyamiz deb bilamiz</h3>
+                <p>
+                   Toyota kampaniyasidan o'rnak olgan holda avtomobillarimizni raqobatbardosh qilishimiz shart
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Brend nomi ham har tilda umumiy aytilishi va chiroyli jaranglashi shart</h3>
+                <p>
+                   Avtomobilsozlik dunyo kelajagi
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!Bizga o'z loyihalaringizni olib keling>
+    <section class="contact" id="contact">
+
+        <h2>Men bilan bog'laning</h2>
+
+        <p>
+            Telegram:
+            <a href="https://t.me/SH">
+                @username
+            </a>
+        </p>
+
+        <p>
+            Instagram:
+            <a href="https://instagram.com/username">
+                @username
+            </a>
+        </p>
+
+        <p>
+            Telefon:
+            <a href="tel:+99877">
+                +998 91
+            </a>
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        © 2026 Mening shaxsiy saytim. Barcha huquqlar himoyalangan.
+    </footer>
+
+</body>
+</html>
